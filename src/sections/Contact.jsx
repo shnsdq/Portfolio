@@ -1,7 +1,20 @@
-import React from 'react'
+import React, { useState } from 'react'
 import TitleHeader from '../components/TitleHeader'
 
 const Contact = () => {
+      
+  const [loading, setLoading] = useState(false);
+  const [form, setForm] = useState({
+    name: "",
+    email: "",
+    message: "",
+  });
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setForm({ ...form, [name]: value });
+  };
+
     return (
         <section id='contact' className='flex-center section-padding'>
             <div className='w-full h-full md:px-10 px-5'>
