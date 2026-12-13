@@ -54,7 +54,7 @@ const Contact = () => {
                                         id='name'
                                         name='name'
                                         placeholder='Your name'
-                                        value={formData.name}
+                                        value={form.name}
                                         onChange={handleChange}
                                         required />
                                 </div>
@@ -64,7 +64,7 @@ const Contact = () => {
                                         id='email'
                                         name='email'
                                         placeholder='Your email address'
-                                        value={formData.name}
+                                        value={form.name}
                                         onChange={handleChange}
                                         required />
                                 </div>
@@ -75,7 +75,7 @@ const Contact = () => {
                                         name='message'
                                         rows="5"
                                         placeholder='Your message'
-                                        value={formData.message}
+                                        value={form.message}
                                         onChange={handleChange}
                                         required
                                     ></textarea>
