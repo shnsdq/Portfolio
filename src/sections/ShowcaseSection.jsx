@@ -46,36 +46,31 @@ const ShowcaseSection = () => {
                     {/* LEFT */}
                     <div className='first-project-wrapper' ref={project1Ref}>
                         <div className='image-wrapper'>
-                            <img src="/images/project1.png" alt="Ryde" />
-
+                            <img src="/images/project1.png" alt="LMS" />
                         </div>
                         <div className='text-content'>
-                            <h2>On-Demand Rides Made Simple with a Powerful, User-friendly App called Ryde</h2>
+                            <h2>AI-Powered Learning Management System (LMS)</h2>
                             <p className='text-white-5 md:text-xl'>
-                                An app built with React Native, Expo, & TailwindCSS for a fast, user-friendly experience.
+                                A full-stack LMS with dedicated student and instructor dashboards for online course management and learning.
                             </p>
-
                         </div>
-
                     </div>
                     {/* RIGHT */}
                     <div className='project-list-wrapper overflow-hidden'>
                         <div className='project' ref={project2Ref}>
                             <div className='image-wrapper bg-[#ffefdb]'>
-                                <img src="/images/project2.png" alt="Library Management Platform" />
+                                <img src="/images/project2.png" alt="E-Commerce Platform" />
                             </div>
-                            <h2>Library Management Platform</h2>
+                            <h2>E-Commerce Platform</h2>
                         </div>
                         <div className='project' ref={project3Ref}>
                             <div className='image-wrapper bg-[#ffe7eb]'>
-                                <img src="/images/project3.png" alt="YC Directory" />
+                                <img src="/images/project3.png" alt="Chat" />
                             </div>
-                            <h2>YC Directory - A Startup Showcase App</h2>
+                            <h2> A Chat App </h2>
                         </div>
                     </div>
-
                 </div>
-
             </div>
         </section>
     )
