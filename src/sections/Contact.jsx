@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react'
 import TitleHeader from '../components/TitleHeader'
 import emailjs from '@emailjs/browser'
+import ContactExperience from '../components/Models/contact/ContactExperience'
 
 const Contact = () => {
 
@@ -20,14 +21,16 @@ const Contact = () => {
     const handleSubmit = async (e) => {
         e.preventDefault()
         setLoading(true)
+        
         try {
             await emailjs.sendForm(
                 import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
                 import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
                 formRef.current,
-                import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY,
+                import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
             )
 
+            //Reset form
             setForm({ name: '', email: '', message: '' })
         } catch (error) {
             console.log('Emailjs error', error)
@@ -40,7 +43,7 @@ const Contact = () => {
     return (
         <section id='contact' className='flex-center section-padding'>
             <div className='w-full h-full md:px-10 px-5'>
-                <TitleHeader title="Get In Touch With Me" sub="Contact Information" />
+                <TitleHeader title="Get In Touch With Me" sub="Have questions or ideas?Let's talk!" />
 
                 <div className='mt-16 grid-12-cols'>
                     {/* Contact form -Left side */}
@@ -64,27 +67,29 @@ const Contact = () => {
                                         id='email'
                                         name='email'
                                         placeholder='Your email address'
-                                        value={form.name}
+                                        value={form.email}
                                         onChange={handleChange}
                                         required />
                                 </div>
                                 <div>
-                                    <label htmlFor="message">Message</label>
+                                    <label htmlFor="message">Your Message</label>
                                     <textarea
                                         id='message'
                                         name='message'
                                         rows="5"
-                                        placeholder='Your message'
+                                        placeholder='How can I help you?'
                                         value={form.message}
                                         onChange={handleChange}
                                         required
-                                    ></textarea>
+                                    />
                                 </div>
 
-                                <button type='submit' disabled={loading} >
+                                <button type='submit' >
                                     <div className='cta-button group'>
                                         <div className='bg-circle' />
-                                        <p className='text'>{loading ? 'Sending...' : 'Send Message'}</p>
+                                        <p className='text'>
+                                            {loading ? 'Sending...' : 'Send Message'}
+                                            </p>
                                         <div className='arrow-wrapper'>
                                             <img src="/images/arrow-down.svg" alt="arrow" />
                                         </div>
@@ -97,7 +102,7 @@ const Contact = () => {
                     {/* 3D Experience - Right Side */}
                     <div className='xl:col-span-7 min-h-96'>
                         <div className='w-full h-full bg-[#cd7c2e] hover:cursor-grab rounded-3xl overflow-hidden'>
-
+                            <ContactExperience />
                         </div>
                     </div>
                 </div>
