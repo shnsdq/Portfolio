@@ -67,11 +67,11 @@ const ExperienceSection = () => {
                         {expCards.map((card, index) => (
                             <div key={card.title} className='exp-card-wrapper'>
                                 <div className='xl:w-2/6 timeline-card'>
-                                    <GlowCard card={card} index={index} >
+                                     <GlowCard card={card} index={index} >
                                         <div>
                                             <img src={card.imgPath} alt={card.title} />
                                         </div>
-                                    </GlowCard>
+                                    </GlowCard> 
                                 </div>
 
                                   {/* second half */}
@@ -96,10 +96,8 @@ const ExperienceSection = () => {
                                                             {responsibility}
                                                         </li>
                                                     ))}
-
                                                 </ul>
                                             </div>
-
                                         </div>
                                     </div>
                                 </div>
