@@ -69,7 +69,7 @@ const ExperienceSection = () => {
                                 <div className='xl:w-2/6 timeline-card'>
                                      <GlowCard card={card} index={index} >
                                         <div>
-                                            <img src={card.imgPath} alt={card.title} />
+                                            <img className='w-20 h-20' src={card.imgPath} alt={card.title} />
                                         </div>
                                     </GlowCard> 
                                 </div>
