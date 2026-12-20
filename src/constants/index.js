@@ -91,24 +91,24 @@ const abilities = [
 
 const techStackImgs = [
   {
-    name: "React Developer",
+    name: "Reactjs",
     imgPath: "/images/logos/react.png",
   },
   {
-    name: "Python Developer",
-    imgPath: "/images/logos/python.svg",
+    name: "Javascript",
+    imgPath: "/images/logos/javascript.jpg",
   },
   {
-    name: "Backend Developer",
+    name: "Nodejs",
     imgPath: "/images/logos/node.png",
   },
   {
-    name: "Interactive Developer",
-    imgPath: "/images/logos/three.png",
+    name: "MongoDB",
+    imgPath: "/images/logos/mongodb.png",
   },
   {
-    name: "Project Manager",
-    imgPath: "/images/logos/git.svg",
+    name: "Tailwind CSS",
+    imgPath: "/images/logos/tailwindcss.jpg",
   },
 ];
 
@@ -148,8 +148,8 @@ const techStackIcons = [
 const expCards = [
   {
     review: "Shaheen brought creativity and technical expertise to the team, significantly improving our overall performance. Her work has been invaluable in delivering faster experiences.",
-    imgPath: "/images/exp1.png",
-    logoPath: "/images/logo1.png",
+    imgPath: "/images/logo1.jpg",
+    logoPath: "/images/logo1.jpg",
     title: "Data Analyst Intern",
     date: "July 2022 - Oct 2022",
     responsibilities: [
@@ -159,8 +159,8 @@ const expCards = [
   },
   {
     review: "Shaheen’s contributions to web application have been outstanding. She approaches challenges with a problem-solving mindset.",
-    imgPath: "/images/exp2.png",
-    logoPath: "/images/logo2.png",
+    imgPath: "/images/logo2.jpg",
+    logoPath: "/images/logo2.jpg",
     title: "Full Stack Developer Intern",
     date: "July 2017 - Sep 2017",
     responsibilities: [
@@ -173,11 +173,11 @@ const expCards = [
 const expLogos = [
   {
     name: "logo1",
-    imgPath: "/images/logo1.png",
+    imgPath: "/images/logo1.jpg",
   },
   {
     name: "logo2",
-    imgPath: "/images/logo2.png",
+    imgPath: "/images/logo2.jpg",
   },
   {
     name: "logo3",
@@ -231,21 +231,23 @@ const testimonials = [
 ];
 
 const socialImgs = [
+  // {
+  //   name: "insta",
+  //   imgPath: "/images/insta.png",
+  // },
+  // {
+  //   name: "fb",
+  //   imgPath: "/images/fb.png",
+  // },
   {
-    name: "insta",
-    imgPath: "/images/insta.png",
-  },
-  {
-    name: "fb",
-    imgPath: "/images/fb.png",
-  },
-  {
-    name: "x",
-    imgPath: "/images/x.png",
+    name: "github",
+    imgPath: "/images/github.png",
+    url:"https://github.com/shnsdq"
   },
   {
     name: "linkedin",
     imgPath: "/images/linkedin.png",
+    url:"https://www.linkedin.com/in/shaheen-siddiqui/"
   },
 ];
 
