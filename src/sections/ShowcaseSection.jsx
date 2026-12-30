@@ -59,9 +59,9 @@ const ShowcaseSection = () => {
                     <div className='project-list-wrapper overflow-hidden'>
                         <div className='project' ref={project2Ref}>
                             <div className='image-wrapper bg-[#ffefdb]'>
-                                <img src="/images/project2.png" alt="E-Commerce Platform" />
+                                <img src="/images/project2.png" alt="Job Portal" />
                             </div>
-                            <h2>E-Commerce Platform</h2>
+                            <h2>Job Portal</h2>
                         </div>
                         <div className='project' ref={project3Ref}>
                             <div className='image-wrapper bg-[#ffe7eb]'>

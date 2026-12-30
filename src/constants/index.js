@@ -241,7 +241,7 @@ const socialImgs = [
   // },
   {
     name: "github",
-    imgPath: "/images/github.png",
+    imgPath: "/images/github.jpg",
     url:"https://github.com/shnsdq"
   },
   {
