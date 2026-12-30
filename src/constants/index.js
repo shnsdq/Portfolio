@@ -155,6 +155,7 @@ const expCards = [
     responsibilities: [
       "Analyzed segments of highest converting leads & increased the conversion rate by 30%.",
       "Automated reports which ran through manual intervention before, saving 87% of the time.",
+      "Suggested marketing & business insights."
     ],
   },
   {

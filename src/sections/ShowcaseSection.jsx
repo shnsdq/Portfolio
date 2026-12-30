@@ -61,7 +61,7 @@ const ShowcaseSection = () => {
                             <div className='image-wrapper bg-[#ffefdb]'>
                                 <img src="/images/project2.png" alt="Job Portal" />
                             </div>
-                            <h2>Job Portal</h2>
+                            <h2>A Job Portal</h2>
                         </div>
                         <div className='project' ref={project3Ref}>
                             <div className='image-wrapper bg-[#ffe7eb]'>
